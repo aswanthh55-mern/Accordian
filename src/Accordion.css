@@ -1,0 +1,78 @@
+body{
+    background-color: white;
+    font-family: sans-serif;
+}
+.mn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.main{
+    width: 500px;
+    height: 500px;
+    display: block;
+}
+.sub{
+    background-color: rgb(152, 155, 178);
+    border-radius: 5px;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    width: 100%;
+    height: 50px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+   align-items: center;
+   margin-top: 15px;
+   z-index: 2;
+   position: relative;
+   transition: transform .3s;
+   
+}
+.sub:hover{
+   
+    transform: scaley(1.1);
+}
+button{
+    display: flex;
+    justify-content: center;
+    height: 30px;
+    width: 30px;
+    font-size: 9px;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0);
+    border: 0;
+    cursor: pointer;
+    color: white;
+}
+h1{
+    text-align: center;
+    color: rgb(3, 9, 63);
+    font-size: 60px;
+}
+.con{
+    background-color: rgb(228, 227, 226);
+    color: rgb(3, 9, 63);
+    margin-bottom: 8px;
+    word-wrap: break-word;
+    text-align: left;
+    position: absolute;
+    position: relative;
+    z-index: 1;
+    border:  2px solid rgb(152, 155, 178);
+    border-top: 0;
+   animation: anim 3s ease-in-out ; 
+   font-size: 15px;
+   line-height: 20px;
+}
+i{
+    font-size: 10px;
+}
+.title{
+    color: white;
+}
+ /* @keyframes anim{
+from {top: -20px;}
+to {top: -3px;}
+} */
